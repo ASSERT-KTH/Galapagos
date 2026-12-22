@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: If you use this repository, please cite the paper below.
+type: software
+title: Galapagos
+repository-code: https://github.com/ASSERT-KTH/Galapagos
+authors:
+- family-names: Ron
+  given-names: Javier
+- family-names: Gaspar
+  given-names: Diogo
+- family-names: Cabrera Arteaga
+  given-names: Javier
+- family-names: Baudry
+  given-names: Benoit
+- family-names: Monperrus
+  given-names: Martin
+preferred-citation:
+  type: article
+  title: 'Galápagos: Automated N-Version Programming with LLMs'
+  authors:
+  - family-names: Ron
+    given-names: Javier
+  - family-names: Gaspar
+    given-names: Diogo
+  - family-names: Cabrera Arteaga
+    given-names: Javier
+  - family-names: Baudry
+    given-names: Benoit
+  - family-names: Monperrus
+    given-names: Martin
+  year: 2026
+  journal: ACM Transactions on Software Engineering and Methodology
+  doi: 10.1145/3785363
+  url: https://arxiv.org/abs/2408.09536
+  identifiers:
+  - type: other
+    value: arXiv:2408.09536
